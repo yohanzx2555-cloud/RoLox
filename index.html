@@ -16,20 +16,20 @@
     </header>
     <main class="layout">
       <section class="game-panel">
-        <div class="game-heading"><div><p class="eyebrow">SEU PRIMEIRO MUNDO</p><h1>Baseplace</h1><p class="subheading">Explore, construa e encontre outros jogadores.</p></div><div class="world-status"><span class="live-dot"></span> AO VIVO</div></div>
+        <div class="game-heading"><div><p class="eyebrow">SEU PRIMEIRO MUNDO</p><h1>Baseplace</h1><p class="subheading">Explore, movimente-se e encontre outros jogadores.</p></div><div class="world-status"><span class="live-dot"></span> AO VIVO</div></div>
         <div id="game-container" class="game-container">
           <div class="game-loading" id="game-loading">Preparando seu mundo...</div>
           <div class="crosshair" aria-hidden="true">+</div>
           <div class="game-hud"><span id="coords">X 0 · Z 0</span><span id="players-count">0 jogadores</span></div>
-          <div class="hotbar" id="hotbar"><button class="slot selected" data-block="grass" title="Grama">🟩<small>1</small></button><button class="slot" data-block="dirt" title="Terra">🟫<small>2</small></button><button class="slot" data-block="stone" title="Pedra">⬜<small>3</small></button><button class="slot" data-block="wood" title="Madeira">🪵<small>4</small></button><button class="slot" data-block="brick" title="Tijolo">🧱<small>5</small></button></div>
-          <div class="game-tip">Clique no mundo para capturar o mouse · WASD mover · Espaço pular · Clique esquerdo quebrar · Direito colocar · ESC liberar</div>
+          <div class="game-tip">WASD para mover · Espaço para pular · arraste para girar a câmera</div>
+          
         </div>
         <div class="game-actions"><span id="game-message">Entre para salvar seu personagem e jogar online.</span><button id="fullscreen-btn" class="ghost-btn">⛶ Tela cheia</button></div>
       </section>
       <aside class="sidebar">
         <section class="side-card profile-card"><div class="section-title"><h2>Seu personagem</h2><span class="tiny-tag">AVATAR</span></div><div class="profile-content" id="profile-content"><div class="avatar-preview">?</div><div><strong>Visitante</strong><p>Entre para personalizar</p></div></div><div class="avatar-colors" id="avatar-colors"><button data-color="#4f8cff" style="--swatch:#4f8cff" aria-label="Azul"></button><button data-color="#e87952" style="--swatch:#e87952" aria-label="Laranja"></button><button data-color="#9b75e8" style="--swatch:#9b75e8" aria-label="Roxo"></button><button data-color="#45b98a" style="--swatch:#45b98a" aria-label="Verde"></button></div></section>
         <section class="side-card chat-card"><div class="section-title"><h2>Chat do mundo</h2><span class="chat-live"><span class="live-dot"></span> AO VIVO</span></div><div id="chat-messages" class="chat-messages"><div class="empty-chat">O chat da Baseplace aparece aqui. Diga oi! 👋</div></div><form id="chat-form" class="chat-form"><input id="chat-input" maxlength="240" placeholder="Escreva uma mensagem..." autocomplete="off" aria-label="Mensagem do chat" /><button type="submit" aria-label="Enviar mensagem">➤</button></form><p class="chat-note">Seja gentil. Não compartilhe dados pessoais.</p></section>
-        <section class="side-card controls-card"><div class="section-title"><h2>Como jogar</h2></div><div class="control-row"><kbd>W A S D</kbd><span>Mover personagem</span></div><div class="control-row"><kbd>ESPAÇO</kbd><span>Pular</span></div><div class="control-row"><kbd>1–5</kbd><span>Selecionar bloco</span></div><div class="control-row"><kbd>🖱</kbd><span>Quebrar / colocar</span></div><p class="small-note">A Baseplace é o mundo inicial. Mais mundos poderão ser adicionados futuramente.</p></section>
+        <section class="side-card controls-card"><div class="section-title"><h2>Como jogar</h2></div><div class="control-row"><kbd>W A S D</kbd><span>Mover personagem</span></div><div class="control-row"><kbd>ESPAÇO</kbd><span>Pular</span></div><div class="control-row"><kbd>ARRASTAR</kbd><span>Girar a câmera</span></div><p class="small-note">O mundo usa blocos apenas como textura visual. A jogabilidade é de aventura social em terceira pessoa, no estilo Roblox.</p></section>
       </aside>
     </main>
     <footer>RoLox <span>•</span> Um mundo, infinitas possibilidades.</footer>
