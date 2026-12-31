@@ -28,7 +28,7 @@ Para publicar as regras com a Firebase CLI:
 npm install -g firebase-tools
 firebase login
 firebase use rolox-8e385
-firebase deploy --only database,firestore:rules
+firebase deploy --only database
 ```
 
 O repositório inclui workflow do GitHub Pages. Em **Settings → Pages**, escolha **GitHub Actions** como fonte. Cada push na branch `main` gera uma nova publicação.
