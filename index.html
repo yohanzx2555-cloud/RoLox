@@ -1,40 +1,19 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#111827" />
-  <meta name="description" content="RoLox — um mundo social de blocos para explorar e construir." />
-  <title>RoLox — Baseplace</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#101820"><meta name="description" content="RoLox — mundo 3D social online."><title>RoLox</title>
 </head>
 <body>
-  <div id="app">
-    <header class="topbar">
-      <a class="brand" href="#" aria-label="RoLox início"><span class="brand-mark">R</span><span>RoLox</span></a>
-      <div class="place-label"><span class="live-dot"></span> BASEPLACE <small>• 1 mundo</small></div>
-      <div class="account-area" id="account-area"><span class="muted">Conectando...</span></div>
-    </header>
-    <main class="layout">
-      <section class="game-panel">
-        <div class="game-heading"><div><p class="eyebrow">SEU PRIMEIRO MUNDO</p><h1>Baseplace</h1><p class="subheading">Explore, movimente-se e encontre outros jogadores.</p></div><div class="world-status"><span class="live-dot"></span> AO VIVO</div></div>
-        <div id="game-container" class="game-container">
-          <div class="game-loading" id="game-loading">Preparando seu mundo...</div>
-          <div class="crosshair" aria-hidden="true">+</div>
-          <div class="game-hud"><span id="coords">X 0 · Z 0</span><span id="players-count">0 jogadores</span></div>
-          <div class="game-tip">WASD para mover · Espaço para pular · arraste para girar a câmera</div>
-          
-        </div>
-        <div class="game-actions"><span id="game-message">Entre para salvar seu personagem e jogar online.</span><button id="fullscreen-btn" class="ghost-btn">⛶ Tela cheia</button></div>
-      </section>
-      <aside class="sidebar">
-        <section class="side-card profile-card"><div class="section-title"><h2>Seu personagem</h2><span class="tiny-tag">AVATAR</span></div><div class="profile-content" id="profile-content"><div class="avatar-preview">?</div><div><strong>Visitante</strong><p>Entre para personalizar</p></div></div><div class="avatar-colors" id="avatar-colors"><button data-color="#4f8cff" style="--swatch:#4f8cff" aria-label="Azul"></button><button data-color="#e87952" style="--swatch:#e87952" aria-label="Laranja"></button><button data-color="#9b75e8" style="--swatch:#9b75e8" aria-label="Roxo"></button><button data-color="#45b98a" style="--swatch:#45b98a" aria-label="Verde"></button></div></section>
-        <section class="side-card chat-card"><div class="section-title"><h2>Chat do mundo</h2><span class="chat-live"><span class="live-dot"></span> AO VIVO</span></div><div id="chat-messages" class="chat-messages"><div class="empty-chat">O chat da Baseplace aparece aqui. Diga oi! 👋</div></div><form id="chat-form" class="chat-form"><input id="chat-input" maxlength="240" placeholder="Escreva uma mensagem..." autocomplete="off" aria-label="Mensagem do chat" /><button type="submit" aria-label="Enviar mensagem">➤</button></form><p class="chat-note">Seja gentil. Não compartilhe dados pessoais.</p></section>
-        <section class="side-card controls-card"><div class="section-title"><h2>Como jogar</h2></div><div class="control-row"><kbd>W A S D</kbd><span>Mover personagem</span></div><div class="control-row"><kbd>ESPAÇO</kbd><span>Pular</span></div><div class="control-row"><kbd>ARRASTAR</kbd><span>Girar a câmera</span></div><p class="small-note">O mundo usa blocos apenas como textura visual. A jogabilidade é de aventura social em terceira pessoa, no estilo Roblox.</p></section>
-      </aside>
-    </main>
-    <footer>RoLox <span>•</span> Um mundo, infinitas possibilidades.</footer>
-  </div>
-  <div id="auth-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="auth-title"><div class="modal-card"><button id="close-modal" class="close-btn" aria-label="Fechar">×</button><div class="brand modal-brand"><span class="brand-mark">R</span><span>RoLox</span></div><h2 id="auth-title">Entre na Baseplace</h2><p class="modal-copy">Crie sua conta para salvar seu personagem e conversar com a comunidade.</p><form id="auth-form"><label for="auth-name" id="name-label" class="hidden">Nome de jogador</label><input id="auth-name" class="hidden" maxlength="18" placeholder="Seu nome no RoLox" /><label for="auth-email">E-mail</label><input id="auth-email" type="email" required placeholder="voce@email.com" autocomplete="email" /><label for="auth-password">Senha</label><input id="auth-password" type="password" required minlength="6" placeholder="Mínimo de 6 caracteres" autocomplete="current-password" /><p id="auth-error" class="error-text"></p><button id="auth-submit" class="primary-btn" type="submit">Entrar</button></form><button id="auth-toggle" class="text-btn">Ainda não tem conta? Criar conta</button></div></div>
-  <script type="module" src="/src/main.js"></script>
-</body>
-</html>
+<main id="game-container" aria-label="Mundo 3D RoLox">
+  <div id="game-loading">Entrando na Baseplace…</div>
+  <div class="brand"><span class="brand-icon">R</span> RoLox <span class="live"><i></i> ONLINE</span></div>
+  <div class="hud"><span id="players-count">Conectando…</span><span id="coords">X 0 · Z 0</span></div>
+  <div class="crosshair">+</div>
+  <div id="game-message" class="hint">Carregando mundo…</div>
+  <section class="chat" id="chat-panel"><div class="chat-head"><b>Chat público</b><span id="chat-status">AO VIVO</span><button id="chat-hide" aria-label="Minimizar chat">−</button></div><div id="chat-messages" class="chat-messages"><p>Conectando ao chat…</p></div><form id="chat-form"><input id="chat-input" maxlength="240" placeholder="Mensagem…" autocomplete="off" aria-label="Mensagem"><button aria-label="Enviar">➤</button></form></section>
+  <button id="chat-open" class="chat-open" aria-label="Abrir chat">☰ Chat</button>
+  <div class="mobile-controls"><div id="joystick" class="joystick" aria-label="Controle de movimento"><div id="stick"></div></div><button id="jump" class="jump" aria-label="Pular">↑</button></div>
+  <button id="fullscreen-btn" class="fullscreen" aria-label="Tela cheia">⛶</button>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body></html>
